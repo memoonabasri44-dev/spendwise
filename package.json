@@ -1,0 +1,6 @@
+{
+  "homepage": "https://memoonabasri44-dev.github.io/spendwise",
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
